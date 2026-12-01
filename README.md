@@ -12,7 +12,7 @@ Shanghai Jiao Tong University<br>
 
 
 
-[[paper]()] [[project](https://zheng-chen.cn/Hihaze/)] [[arXiv]()]
+[[paper](https://arxiv.org/pdf/2610.25832)] [[project](https://zheng-chen.cn/Hihaze/)] [[arXiv](https://arxiv.org/abs/2610.25832)] [[supplementary material](https://github.com/zhengchen1999/Hihaze/releases/download/v1/Supplementary_Material.pdf)]
 
 
 
